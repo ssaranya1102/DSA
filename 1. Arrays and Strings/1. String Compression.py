@@ -64,3 +64,10 @@ print("Compressed Array:", chars)
 # Output:
 # Compressed Length: 6
 # Compressed Array: ['a', '2', 'b', '2', 'c', '3']
+
+# ============================================================
+# Complexity Analysis
+# ============================================================
+# Time Complexity: O(n)
+# Space Complexity: O(n) - Extra result list is used.
+# ============================================================
